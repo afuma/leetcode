@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# pytest cache
+.pytest_cache/
+.cache/
+*.log
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# VSCode
+.vscode/
+
+# JetBrains IDEs (PyCharm)
+.idea/
+
+# MacOS
+.DS_Store
+
+# Environments
+env/
+venv/
+ENV/
+.venv/
+
+# Misc
+*.swp
+*.swo
+
